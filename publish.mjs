@@ -151,6 +151,10 @@ const dep = await sh(`npx --yes wrangler pages deploy . --project-name ${REPO} -
 if (dep.code !== 0) die("Cloudflare deploy failed.");
 const DEP_URL = (dep.out.match(/https:\/\/[a-z0-9.-]+\.pages\.dev/g) || []).pop();
 process.chdir(ROOT);
+// The real production URL comes from the deploy output (Cloudflare may add a suffix like kitabi-65l when the plain name is taken by someone else).
+const mProd = DEP_URL && DEP_URL.match(/^https:\/\/[a-f0-9]{8}\.([a-z0-9-]+\.pages\.dev)$/);
+if (mProd) SITE = "https://" + mProd[1];
+else if (DEP_URL) SITE = DEP_URL;
 
 async function up(url) { try { return (await fetch(url, { redirect: "follow" })).ok; } catch { return false; } }
 let live = false;
