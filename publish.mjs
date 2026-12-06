@@ -88,9 +88,13 @@ const sql = (query) => mgmt("/database/query", { method: "POST", body: JSON.stri
 
 // ---------- 1) GitHub ----------
 step("1/4 GitHub");
-if ((await sh("gh auth status", { quiet: true })).code !== 0) {
-  log("Browser will open: log in to GitHub and approve.");
-  if ((await sh("gh auth login -w -p https")).code !== 0) die("GitHub login failed.");
+const st = await sh("gh auth status", { quiet: true });
+if (st.code !== 0) {
+  log("Browser will open: log in to GitHub, type the code shown here, and approve.");
+  if ((await sh("gh auth login -w -p https -s workflow")).code !== 0) die("GitHub login failed.");
+} else if (!/workflow/.test(st.out)) {
+  log("Adding the 'workflow' permission (needed to upload .github/workflows). Type the code shown here in the browser and approve.");
+  if ((await sh("gh auth refresh -h github.com -s workflow")).code !== 0) die("Could not add the workflow permission.");
 }
 const login = (await sh("gh api user --jq .login", { quiet: true })).out.trim();
 if (!login) die("Could not read GitHub username.");
