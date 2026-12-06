@@ -47,10 +47,13 @@ if (major < 18) die("Node 18+ is required. Update Node.js from nodejs.org");
 log("Kitabi: automatic publish. Answer these once, then it runs by itself.");
 log("(A browser will open 2 times to approve GitHub and Cloudflare login.)\n");
 const REPO = await ask("GitHub repo name", "kitabi");
+const SITE_ONLY = process.argv.includes("--site-only");
+let PAT = "", FULL = false, SECRET = "", ADMIN_EMAIL = "", ADMIN_PASS = "";
+if (!SITE_ONLY) {
 log("\nSupabase access token (full automation): https://supabase.com/dashboard/account/tokens");
 log("Press Enter to skip it if you do not have one (limited mode, uses the secret key instead).");
-let PAT = await ask("Access token (sbp_...) or Enter");
-let FULL = false;
+PAT = await ask("Access token (sbp_...) or Enter");
+
 if (PAT.startsWith("sbp_")) {
   try {
     const r0 = await fetch("https://api.supabase.com/v1/projects/" + REF, { headers: { Authorization: "Bearer " + PAT } });
@@ -58,15 +61,17 @@ if (PAT.startsWith("sbp_")) {
     else log("\n! Token rejected for this project (" + r0.status + "): it is probably from a different Supabase account/organization, or has low permissions. Switching to limited mode.");
   } catch { log("\n! Could not reach Supabase to check the token. Switching to limited mode."); }
 }
-let SECRET = "";
+
 if (!FULL) {
   log("\nLimited mode needs the project secret key (Settings > API Keys > Secret keys, starts with sb_secret_).");
   SECRET = await ask("Secret key");
   if (!/^(sb_secret_|eyJ)/.test(SECRET)) die("That does not look like a Supabase secret/service_role key.");
 }
-const ADMIN_EMAIL = (await ask("Your admin email for the site (new or existing account)")).toLowerCase();
-const ADMIN_PASS = await ask("Admin password (min 8 chars; used only if the account is new)");
+ADMIN_EMAIL = (await ask("Your admin email for the site (new or existing account)")).toLowerCase();
+ADMIN_PASS = await ask("Admin password (min 8 chars; used only if the account is new)");
 if (!ADMIN_EMAIL.includes("@") || ADMIN_PASS.length < 8) die("Invalid admin email or password too short.");
+
+}
 rl.close();
 
 await ensureTool("git", "Git.Git", "C:\\Program Files\\Git\\cmd");
@@ -162,10 +167,11 @@ for (let i = 0; i < 12 && !live; i++) { live = await up(SITE); if (!live) await 
 if (!live && DEP_URL && (await up(DEP_URL))) { SITE = DEP_URL; live = true; }
 log(live ? "OK: " + SITE : "Deployed, but could not confirm the site URL yet: " + SITE);
 
+const MANUAL = [];
+if (!SITE_ONLY) {
 // ---------- Supabase ----------
 const migDir = join(ROOT, "supabase", "migrations");
 const files = readdirSync(migDir).filter((f) => f.endsWith(".sql")).sort();
-const MANUAL = [];
 let service = SECRET;
 const authHeaders = (k) => (k.startsWith("eyJ") ? { apikey: k, Authorization: "Bearer " + k } : { apikey: k });
 
@@ -248,6 +254,8 @@ if (FULL) {
     MANUAL.push(`After running the SQL file, run this once in SQL Editor: insert into kitabi_admins (user_id, role) values ('${uid}', 'owner') on conflict (user_id) do update set role = 'owner';`);
     log("Admin row not added yet (tables may be missing). The exact SQL is printed at the end.");
   }
+}
+
 }
 
 // ---------- verify ----------
