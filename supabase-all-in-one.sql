@@ -1472,5 +1472,3 @@ create index if not exists kitabi_reports_target_idx on kitabi_reports (kind, ta
 -- دعم ON DELETE SET NULL (من غير الفهارس دي مسح مستخدم بيعمل scan كامل)
 create index if not exists kitabi_audit_actor_idx   on kitabi_audit (actor) where actor is not null;
 create index if not exists kitabi_bans_by_admin_idx on kitabi_bans (by_admin) where by_admin is not null;
-
-
