@@ -1,0 +1,35 @@
+{
+  "name": "kitabi-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "كتابي: واجهة Vue 3 الجديدة (المرحلة 1: الأساس فقط). بتتبني جنب الواجهة القديمة وما بتلمسهاش.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "pinia": "^3.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

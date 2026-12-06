@@ -1,0 +1,47 @@
+# أسرار (لا تترفع أبدًا). الـ .env.example بس هو اللي يترفع
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+
+# تبعيات
+node_modules/
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars*
+
+# اختبارات وتقارير
+coverage/
+tests/playwright-report/
+tests/test-results/
+playwright-report/
+test-results/
+
+# لوجات
+*.log
+npm-debug.log*
+
+# مؤقت ونسخ احتياطي
+tmp/
+*.tmp
+*.bak
+*.zip
+
+# نظام التشغيل والمحررات
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Supabase CLI
+supabase/.temp/
+supabase/.branches/
+tests/node_modules/
+
+# publish script output
+backups/
+kitabi-links.txt

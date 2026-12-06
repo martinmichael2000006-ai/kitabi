@@ -1,0 +1,2 @@
+# Cloudflare Pages: كل المسارات ترجع لـ index.html عشان الـ client-side routing (history mode) يشتغل لو الصفحة اتعملها refresh.
+/*  /index.html  200

@@ -1,0 +1,38 @@
+# Render Blueprint: كتابي API (فولدر server/)
+services:
+  - type: web
+    name: kitabi-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install      # بدّلها لـ npm ci بعد ما تعمل commit لـ package-lock.json
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: NODE_ENV
+        value: production
+      - key: CORS_ORIGINS
+        sync: false                # بتدخله من لوحة Render
+      - key: SUPABASE_URL
+        sync: false                # https://xxxx.supabase.co
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false                # سر: بتدخله من لوحة Render بس
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false                # من لوحة Cloudinary
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false                # سر: بتدخله من لوحة Render بس
+      - key: RESEND_API_KEY
+        sync: false                # سر: من Resend (الإيميلات)
+      - key: MAIL_FROM
+        sync: false                # كتابي <noreply@yourdomain.com> (دومين متحقَّق في Resend)
+      - key: SITE_URL
+        sync: false                # https://kitabi.pages.dev
+      - key: ADMIN_REPORT_EMAILS
+        sync: false                # إيميلات الأدمن للتقرير الأسبوعي، مفصولة بفاصلة
+      - key: CRON_SECRET
+        sync: false                # سر (24 حرف+) لو هتشغّل التقرير من cron خارجي
