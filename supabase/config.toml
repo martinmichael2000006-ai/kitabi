@@ -1,0 +1,6 @@
+# supabase/config.toml: حد أدنى. لو عايز كل الإعدادات الافتراضية شغّل `supabase init` في مجلد فاضي وقارن.
+project_id = "kitabi"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
