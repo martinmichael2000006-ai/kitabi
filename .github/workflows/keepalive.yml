@@ -1,0 +1,78 @@
+# كتابي Keep-alive: GET /api/health على الـ API كل ~10 دقايق عشان خدمة Render المجانية ماتنامش (cold start حوالي دقيقة).
+#
+# الإعداد (Settings ← Secrets and variables ← Actions):
+#   KEEPALIVE_API_URL    (Secret أو Variable) أصل الـ API من غير / في الآخر، مثال: https://kitabi-api.onrender.com
+#   KEEPALIVE_FRONT_URL  (Variable، اختياري) أصل الواجهة، مثال: https://kitabi.pages.dev. بيبعت ping لـ /api/health بتاعها كمان،
+#                        وده بيعمل طلب على Supabase REST (ممكن يساعد إن مشروع Supabase المجاني ماينقفلش لقلة النشاط، مش مضمون)
+#   KEEPALIVE_ENABLED    (Variable، اختياري) اكتب false لإيقافه من غير ما تعدّل الملف
+# لو KEEPALIVE_API_URL مش متظبّط الـ job بيطلّع warning وبيخلص من غير فشل.
+#
+# الحدود (اقرأها قبل ما تعتمد عليه):
+#  1) GitHub scheduled workflows "best-effort": ممكن تتأخر (وقت الذروة) أو تتسقط. أقل فاصل 5 دقايق. Render بتنيّم الخدمة بعد 15 دقيقة
+#     من غير traffic، فتأخير أكتر من ~5 دقايق بين ping وتاني ممكن يخلّيها تنام. ده تخفيف مش ضمان.
+#  2) الـ schedule بيشتغل من الـ default branch بس، والـ cron بتوقيت UTC.
+#  3) في ريبو public: GitHub بيوقّف الـ schedule تلقائيًا بعد 60 يوم من غير أي نشاط في الريبو (أي commit بيرجّعه).
+#  4) ريبو private على خطة GitHub Free: الحصة 2000 دقيقة Actions في الشهر وكل run بيتحسب دقيقة على الأقل: 6 runs/ساعة × 24 × 30 = 4320 دقيقة.
+#     يعني مش هيكفي (ده غير دقايق الـ CI). الحلول: ريبو public، أو pinger خارجي (cron-job.org / UptimeRobot) بدل الملف ده.
+#  5) تشغيل الخدمة 24/7 بيستهلك حوالي 744 من 750 ساعة Render المجانية في الشهر (للـ workspace كله). خدمة مجانية تانية في نفس الـ workspace
+#     هتخلّي الساعات تخلص، وساعتها Render بتوقّف كل الخدمات المجانية لحد أول الشهر اللي بعده.
+#  6) الـ ping بيصحّي الـ API بس. مش بيصلّح أي حاجة لو الخدمة واقعة. الـ job بيفشل (وGitHub بيبعتلك إيميل) لو /api/health ماردّش 200 بعد 3 محاولات.
+name: Keep-alive
+
+on:
+  schedule:
+    - cron: "3-59/10 * * * *" # الدقايق 3 و13 و23 و33 و43 و53 (UTC). بعيد عن بداية الساعة المزدحمة
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Ping /api/health
+    if: ${{ vars.KEEPALIVE_ENABLED != 'false' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      API_URL: ${{ secrets.KEEPALIVE_API_URL || vars.KEEPALIVE_API_URL }}
+      FRONT_URL: ${{ vars.KEEPALIVE_FRONT_URL }}
+    steps:
+      - name: Ping API
+        run: |
+          set -u
+          if [ -z "${API_URL:-}" ]; then
+            echo "::warning::KEEPALIVE_API_URL مش متظبّط (Secret أو Variable). مفيش ping اتعمل."
+            exit 0
+          fi
+          case "$API_URL" in
+            https://*|http://localhost*|http://127.0.0.1*) ;;
+            *) echo "::error::KEEPALIVE_API_URL لازم يبدأ بـ https://"; exit 1 ;;
+          esac
+          url="${API_URL%/}/api/health"
+          # مهلة طويلة + retry على أي خطأ (بما فيه 502/503 وقت الصحيان) لأن cold start على Render المجاني ممكن ياخد حوالي دقيقة
+          if res="$(curl -sS -f --max-time 90 --retry 3 --retry-delay 15 --retry-all-errors -o /dev/null -w '%{http_code} في %{time_total}ث' "$url")"; then
+            echo "API /api/health -> $res"
+          else
+            echo "::error::API /api/health ماردّش 200 بعد المحاولات (راجع Render ← Logs)"
+            exit 1
+          fi
+
+      - name: Ping front (اختياري، بيلمس Supabase)
+        if: ${{ env.FRONT_URL != '' }}
+        continue-on-error: true
+        run: |
+          set -u
+          case "$FRONT_URL" in
+            https://*|http://localhost*|http://127.0.0.1*) ;;
+            *) echo "::warning::KEEPALIVE_FRONT_URL لازم يبدأ بـ https://"; exit 1 ;;
+          esac
+          url="${FRONT_URL%/}/api/health"
+          if res="$(curl -sS -f --max-time 30 --retry 2 --retry-delay 10 --retry-all-errors -o /dev/null -w '%{http_code} في %{time_total}ث' "$url")"; then
+            echo "Front /api/health -> $res"
+          else
+            echo "::warning::Front /api/health ماردّش 200 (503 = Supabase مش متاح). مش بيفشّل الـ job."
+            exit 1
+          fi

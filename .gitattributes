@@ -1,0 +1,5 @@
+# سكريبتات bash لازم LF حتى على Windows (CRLF بيكسرها)
+*.sh text eol=lf
+*.sql text eol=lf
+*.mjs text eol=lf
+*.bat text eol=crlf
