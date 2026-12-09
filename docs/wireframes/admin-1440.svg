@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1106" viewBox="0 0 1440 1106" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Admin panel wireframe 1440</title>
+<desc id="d">Admin panel, Overview section as seen by an Owner: section navigation, KPI cards, 14-day orders chart, status and category charts, needs-action lists.</desc>
+<defs></defs>
+<rect width="1440" height="1106" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1440.0" height="66.0" rx="0" fill="#fafafa"/>
+<line x1="0.0" y1="66.0" x2="1440.0" y2="66.0" stroke="#d5d9dd" stroke-width="1"/>
+<rect x="1286.0" y="21.0" width="24.0" height="24.0" rx="6" fill="#d5d9dd" stroke="#8d949b" stroke-width="1.2"/>
+<text x="1278.0" y="40.0" font-size="22" text-anchor="end" font-weight="700" fill="#1f2328">LOGO</text>
+<text x="1139.7" y="38.5" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Free library</text>
+<text x="1041.0" y="38.5" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Store</text>
+<text x="934.6" y="38.5" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Readers market</text>
+<text x="812.4" y="38.5" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Community</text>
+<text x="702.0" y="38.5" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Sell a book</text>
+<rect x="274.0" y="13.0" width="40.0" height="40.0" rx="20.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="294.0" cy="33.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<path d="M294.0 26.0 A7 7 0 0 0 294.0 40.0 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="226.0" y="13.0" width="40.0" height="40.0" rx="20.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="246.0" cy="33.0" r="8" fill="#ffffff" stroke="#4b5563" stroke-width="1.6"/>
+<circle cx="246.0" cy="33.0" r="3" fill="#ffffff" stroke="#4b5563" stroke-width="1.4"/>
+<rect x="178.0" y="13.0" width="40.0" height="40.0" rx="20.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<path d="M189.0 26.0 h3 l2.5 10 h8 l2-7 h-12" fill="none" stroke="#8d949b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="196.0" cy="40.0" r="1.6" fill="#4b5563"/>
+<circle cx="203.0" cy="40.0" r="1.6" fill="#4b5563"/>
+<circle cx="210.0" cy="22.0" r="8" fill="#4b5563"/>
+<text x="210.0" y="25.5" font-size="10" text-anchor="middle" font-weight="700" fill="#ffffff">2</text>
+<rect x="130.0" y="13.0" width="40.0" height="40.0" rx="20.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="150.0" cy="30.0" r="4.5" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<path d="M141.0 43.0 c0-6 4-8 9-8 s9 2 9 8" fill="none" stroke="#8d949b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1080.0" y="90.0" width="230.0" height="496.0" rx="18" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<text x="1296.0" y="120.0" font-size="14" text-anchor="end" font-weight="700" fill="#1f2328">Admin name</text>
+<text x="1296.0" y="140.0" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Owner</text>
+<line x1="1088.0" y1="152.0" x2="1302.0" y2="152.0" stroke="#d5d9dd" stroke-width="1"/>
+<rect x="1088.0" y="160.0" width="214.0" height="38.0" rx="10" fill="#eef0f2"/>
+<circle cx="1284.0" cy="179.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="184.0" font-size="14" text-anchor="end" font-weight="700" fill="#1f2328">Overview</text>
+<circle cx="1284.0" cy="221.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="226.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Orders</text>
+<circle cx="1106.0" cy="221.0" r="10" fill="#4b5563"/>
+<text x="1106.0" y="225.0" font-size="11" text-anchor="middle" font-weight="700" fill="#ffffff">3</text>
+<circle cx="1284.0" cy="263.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="268.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Sell requests</text>
+<circle cx="1106.0" cy="263.0" r="10" fill="#4b5563"/>
+<text x="1106.0" y="267.0" font-size="11" text-anchor="middle" font-weight="700" fill="#ffffff">2</text>
+<circle cx="1284.0" cy="305.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="310.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Store &amp; prices</text>
+<circle cx="1284.0" cy="347.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="352.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Community</text>
+<circle cx="1106.0" cy="347.0" r="10" fill="#4b5563"/>
+<text x="1106.0" y="351.0" font-size="11" text-anchor="middle" font-weight="700" fill="#ffffff">1</text>
+<circle cx="1284.0" cy="389.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="394.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Reviews</text>
+<circle cx="1284.0" cy="431.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="436.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Users</text>
+<circle cx="1284.0" cy="473.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="478.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Team &amp; permissions</text>
+<circle cx="1284.0" cy="515.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="520.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Site settings</text>
+<circle cx="1284.0" cy="557.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1266.0" y="562.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Activity log</text>
+<text x="1310.0" y="602.0" font-size="11" text-anchor="end" font-weight="400" fill="#6b7280">sections are filtered by permission;</text>
+<text x="1310.0" y="616.0" font-size="11" text-anchor="end" font-weight="400" fill="#6b7280">Overview is always shown</text>
+<text x="1057.6" y="114.0" font-size="28" text-anchor="end" font-weight="700" fill="#1f2328">Overview</text>
+<text x="1057.6" y="136.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Last updated 00:00</text>
+<rect x="130.0" y="98.0" width="92.0" height="36.0" rx="18.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<text x="176.0" y="120.5" font-size="13" text-anchor="middle" font-weight="600" fill="#1f2328">Refresh</text>
+<rect x="882.3" y="156.0" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="888.3" y1="157.5" x2="1051.6" y2="157.5" stroke="#4b5563" stroke-width="3"/>
+<text x="1041.6" y="196.0" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="1041.6" y="218.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">New orders</text>
+<rect x="694.2" y="156.0" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="700.2" y1="157.5" x2="863.5" y2="157.5" stroke="#4b5563" stroke-width="3"/>
+<text x="853.5" y="196.0" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="853.5" y="218.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">New sell requests</text>
+<rect x="506.2" y="156.0" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="512.2" y1="157.5" x2="675.4" y2="157.5" stroke="#4b5563" stroke-width="3"/>
+<text x="665.4" y="196.0" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="665.4" y="218.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Sales, last 30 days</text>
+<rect x="318.1" y="156.0" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="324.1" y1="157.5" x2="487.4" y2="157.5" stroke="#4b5563" stroke-width="3"/>
+<text x="477.4" y="196.0" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="477.4" y="218.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Total sales</text>
+<rect x="130.0" y="156.0" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="136.0" y1="157.5" x2="299.3" y2="157.5" stroke="#4b5563" stroke-width="3"/>
+<text x="289.3" y="196.0" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="289.3" y="218.0" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Users (+N / 7d)</text>
+<rect x="882.3" y="246.8" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="888.3" y1="248.3" x2="1051.6" y2="248.3" stroke="#4b5563" stroke-width="3"/>
+<text x="1041.6" y="286.8" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="1041.6" y="308.8" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Posts</text>
+<rect x="694.2" y="246.8" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="700.2" y1="248.3" x2="863.5" y2="248.3" stroke="#4b5563" stroke-width="3"/>
+<text x="853.5" y="286.8" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="853.5" y="308.8" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Open reports</text>
+<rect x="506.2" y="246.8" width="175.3" height="78.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<line x1="512.2" y1="248.3" x2="675.4" y2="248.3" stroke="#4b5563" stroke-width="3"/>
+<text x="665.4" y="286.8" font-size="26" text-anchor="end" font-weight="700" fill="#1f2328">000</text>
+<text x="665.4" y="308.8" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Live market listings</text>
+<rect x="130.0" y="345.6" width="927.6" height="160.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="1035.6" cy="369.6" r="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1021.6" y="374.6" font-size="15" text-anchor="end" font-weight="700" fill="#1f2328">Orders, last 14 days</text>
+<rect x="979.9" y="457.6" width="55.7" height="30.0" rx="2" fill="#d5d9dd"/>
+<rect x="916.2" y="435.6" width="55.7" height="52.0" rx="2" fill="#d5d9dd"/>
+<rect x="852.5" y="447.6" width="55.7" height="40.0" rx="2" fill="#d5d9dd"/>
+<rect x="788.9" y="421.6" width="55.7" height="66.0" rx="2" fill="#d5d9dd"/>
+<rect x="725.2" y="439.6" width="55.7" height="48.0" rx="2" fill="#d5d9dd"/>
+<rect x="661.5" y="459.6" width="55.7" height="28.0" rx="2" fill="#d5d9dd"/>
+<rect x="597.8" y="429.6" width="55.7" height="58.0" rx="2" fill="#d5d9dd"/>
+<rect x="534.1" y="415.6" width="55.7" height="72.0" rx="2" fill="#d5d9dd"/>
+<rect x="470.4" y="443.6" width="55.7" height="44.0" rx="2" fill="#d5d9dd"/>
+<rect x="406.7" y="451.6" width="55.7" height="36.0" rx="2" fill="#d5d9dd"/>
+<rect x="343.1" y="427.6" width="55.7" height="60.0" rx="2" fill="#d5d9dd"/>
+<rect x="279.4" y="437.6" width="55.7" height="50.0" rx="2" fill="#d5d9dd"/>
+<rect x="215.7" y="419.6" width="55.7" height="68.0" rx="2" fill="#d5d9dd"/>
+<rect x="152.0" y="445.6" width="55.7" height="42.0" rx="2" fill="#d5d9dd"/>
+<rect x="601.8" y="521.6" width="455.8" height="196.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="1035.6" cy="545.6" r="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1021.6" y="550.6" font-size="15" text-anchor="end" font-weight="700" fill="#1f2328">Orders by status</text>
+<text x="1039.6" y="587.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">New</text>
+<rect x="709.8" y="576.6" width="199.8" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="1039.6" y="615.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Confirmed</text>
+<rect x="772.2" y="604.6" width="137.4" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="1039.6" y="643.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Out for delivery</text>
+<rect x="822.2" y="632.6" width="87.4" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="1039.6" y="671.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Delivered</text>
+<rect x="684.8" y="660.6" width="224.8" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="1039.6" y="699.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Cancelled</text>
+<rect x="872.1" y="688.6" width="37.5" height="14.0" rx="3" fill="#d5d9dd"/>
+<rect x="130.0" y="521.6" width="455.8" height="196.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="563.8" cy="545.6" r="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="549.8" y="550.6" font-size="15" text-anchor="end" font-weight="700" fill="#1f2328">Sales by category</text>
+<text x="567.8" y="587.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Novels</text>
+<rect x="213.0" y="576.6" width="224.8" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="567.8" y="615.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Self-development</text>
+<rect x="287.9" y="604.6" width="149.9" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="567.8" y="643.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Science &amp; tech</text>
+<rect x="337.9" y="632.6" width="99.9" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="567.8" y="671.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">History</text>
+<rect x="312.9" y="660.6" width="124.9" height="14.0" rx="3" fill="#d5d9dd"/>
+<text x="567.8" y="699.6" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">Kids</text>
+<rect x="375.3" y="688.6" width="62.5" height="14.0" rx="3" fill="#d5d9dd"/>
+<rect x="601.8" y="733.6" width="455.8" height="148.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="1035.6" cy="757.6" r="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="1021.6" y="762.6" font-size="15" text-anchor="end" font-weight="700" fill="#1f2328">Needs action</text>
+<text x="1039.6" y="795.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">#000  Customer name · 000 EGP · time</text>
+<text x="1039.6" y="823.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">#000  Customer name · 000 EGP · time</text>
+<text x="1039.6" y="851.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">#000  Customer name · 000 EGP · time</text>
+<rect x="130.0" y="733.6" width="455.8" height="148.0" rx="14" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="563.8" cy="757.6" r="6" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="549.8" y="762.6" font-size="15" text-anchor="end" font-weight="700" fill="#1f2328">Sell requests awaiting review</text>
+<text x="567.8" y="795.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Book title · 000 EGP · Seller name</text>
+<text x="567.8" y="823.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Book title · 000 EGP · Seller name</text>
+<text x="567.8" y="851.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Book title · 000 EGP · Seller name</text>
+<line x1="0.0" y1="937.6" x2="1440.0" y2="937.6" stroke="#d5d9dd" stroke-width="1"/>
+<text x="1310.0" y="989.6" font-size="18" text-anchor="end" font-weight="700" fill="#1f2328">LOGO</text>
+<text x="1310.0" y="1015.6" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">Cash on delivery · we collect the book from the</text>
+<text x="1310.0" y="1035.6" font-size="13" text-anchor="end" font-weight="400" fill="#6b7280">seller and deliver it to the buyer.</text>
+<text x="819.9" y="989.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Free library</text>
+<text x="819.9" y="1013.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Store</text>
+<text x="819.9" y="1037.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Readers market</text>
+<text x="819.9" y="1061.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Community</text>
+<text x="462.9" y="989.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Privacy</text>
+<text x="462.9" y="1013.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Terms</text>
+<text x="462.9" y="1037.6" font-size="13" text-anchor="end" font-weight="400" fill="#1f2328">Language</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="Arial, 'DejaVu Sans', Helvetica, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Login wireframe 1440</title>
+<desc id="d">Login screen: tabs (log in / sign up), Google button, email and password form, forgot-password link, guest option. Two-column shell with a brand panel from 800px.</desc>
+<defs><clipPath id="c1"><rect x="250.0" y="32.0" width="940.0" height="836.0" rx="22"/></clipPath></defs>
+<rect width="1440" height="900" fill="#ffffff"/>
+<rect x="0.0" y="0.0" width="1440.0" height="900.0" rx="0" fill="#eef0f2"/>
+<rect x="250.0" y="32.0" width="940.0" height="836.0" rx="22" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<g clip-path="url(#c1)">
+<rect x="720.0" y="32.0" width="470.0" height="836.0" rx="0" fill="#4b5563"/>
+</g>
+<text x="1155.0" y="95.0" font-size="27" text-anchor="end" font-weight="700" fill="#ffffff">LOGO</text>
+<text x="1155.0" y="129.0" font-size="15" text-anchor="end" font-weight="400" fill="#e5e7eb">Log in to order books, sell yours,</text>
+<text x="1155.0" y="153.0" font-size="15" text-anchor="end" font-weight="400" fill="#e5e7eb">read, listen and share your</text>
+<text x="1155.0" y="177.0" font-size="15" text-anchor="end" font-weight="400" fill="#e5e7eb">opinion.</text>
+<rect x="1131.0" y="743.0" width="24.0" height="90.0" rx="3" fill="#9ca3af"/>
+<rect x="1101.0" y="713.0" width="24.0" height="120.0" rx="3" fill="#9ca3af"/>
+<rect x="1071.0" y="733.0" width="24.0" height="100.0" rx="3" fill="#9ca3af"/>
+<rect x="1041.0" y="703.0" width="24.0" height="130.0" rx="3" fill="#9ca3af"/>
+<rect x="1011.0" y="748.0" width="24.0" height="85.0" rx="3" fill="#9ca3af"/>
+<rect x="981.0" y="723.0" width="24.0" height="110.0" rx="3" fill="#9ca3af"/>
+<rect x="951.0" y="693.0" width="24.0" height="140.0" rx="3" fill="#9ca3af"/>
+<text x="1155.0" y="683.0" font-size="11" text-anchor="end" font-weight="400" fill="#d1d5db">login-mini: 7 book spines (decorative)</text>
+<rect x="552.0" y="74.0" width="130.0" height="36.0" rx="18.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="617.0" y="96.2" font-size="12" text-anchor="middle" font-weight="600" fill="#1f2328">Back to browsing</text>
+<rect x="336.0" y="70.0" width="44.0" height="44.0" rx="22.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="358.0" cy="92.0" r="7" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<path d="M358.0 85.0 A7 7 0 0 0 358.0 99.0 Z" fill="#4b5563" stroke="#4b5563" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="288.0" y="70.0" width="44.0" height="44.0" rx="22.0" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="310.0" cy="92.0" r="8" fill="#ffffff" stroke="#4b5563" stroke-width="1.6"/>
+<circle cx="310.0" cy="92.0" r="3" fill="#ffffff" stroke="#4b5563" stroke-width="1.4"/>
+<text x="358.0" y="130.0" font-size="1" text-anchor="start" font-weight="400" fill="#1f2328"></text>
+<rect x="288.0" y="130.0" width="394.0" height="52.0" rx="12" fill="#eef0f2" stroke="#8d949b" stroke-width="1.2"/>
+<rect x="487.0" y="134.0" width="191.0" height="44.0" rx="9" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<text x="582.5" y="161.0" font-size="14" text-anchor="middle" font-weight="700" fill="#1f2328">Log in</text>
+<text x="387.5" y="161.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1f2328">Sign up</text>
+<rect x="288.0" y="198.0" width="394.0" height="48.0" rx="24" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="577.6" cy="222.0" r="9" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="485.0" y="227.0" font-size="14" text-anchor="middle" font-weight="600" fill="#1f2328">Continue with Google</text>
+<line x1="288.0" y1="272.0" x2="425.7" y2="272.0" stroke="#d5d9dd" stroke-width="1"/>
+<line x1="544.3" y1="272.0" x2="682.0" y2="272.0" stroke="#d5d9dd" stroke-width="1"/>
+<text x="485.0" y="277.0" font-size="13" text-anchor="middle" font-weight="400" fill="#6b7280">or with email</text>
+<text x="682.0" y="311.0" font-size="14" text-anchor="end" font-weight="600" fill="#1f2328">Name</text>
+<text x="288.0" y="311.0" font-size="12" text-anchor="start" font-weight="400" fill="#6b7280">sign-up tab only</text>
+<rect x="288.0" y="320.0" width="394.0" height="44.0" rx="10" fill="#ffffff" stroke="#8d949b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="682.0" y="393.0" font-size="14" text-anchor="end" font-weight="600" fill="#1f2328">Email</text>
+<rect x="288.0" y="402.0" width="394.0" height="44.0" rx="10" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<text x="682.0" y="446.0" font-size="1" text-anchor="start" font-weight="400" fill="#1f2328"></text>
+<text x="682.0" y="475.0" font-size="14" text-anchor="end" font-weight="600" fill="#1f2328">Password</text>
+<rect x="288.0" y="484.0" width="394.0" height="44.0" rx="10" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<text x="302.0" y="511.0" font-size="13" text-anchor="start" font-weight="600" fill="#6b7280">Show</text>
+<rect x="662.0" y="544.0" width="20.0" height="20.0" rx="4" fill="#4b5563" stroke="#4b5563" stroke-width="1.2"/>
+<path d="M667.0 554.0 l4 4 l7 -8" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="654.0" y="559.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Remember me on this device</text>
+<rect x="288.0" y="584.0" width="394.0" height="48.0" rx="24.0" fill="#4b5563" stroke="#4b5563" stroke-width="1.2"/>
+<text x="485.0" y="613.2" font-size="15" text-anchor="middle" font-weight="600" fill="#ffffff">Log in</text>
+<text x="682.0" y="662.0" font-size="14" text-anchor="end" font-weight="400" fill="#1f2328">Forgot your password?</text>
+<line x1="533.8" y1="666.0" x2="682.0" y2="666.0" stroke="#1f2328" stroke-width="1"/>
+<line x1="288.0" y1="698.0" x2="465.7" y2="698.0" stroke="#d5d9dd" stroke-width="1"/>
+<line x1="504.3" y1="698.0" x2="682.0" y2="698.0" stroke="#d5d9dd" stroke-width="1"/>
+<text x="485.0" y="703.0" font-size="13" text-anchor="middle" font-weight="400" fill="#6b7280">or</text>
+<rect x="288.0" y="724.0" width="394.0" height="48.0" rx="24" fill="#ffffff" stroke="#8d949b" stroke-width="1.2"/>
+<circle cx="614.4" cy="748.0" r="8" fill="#ffffff" stroke="#4b5563" stroke-width="1.2"/>
+<text x="485.0" y="753.0" font-size="14" text-anchor="middle" font-weight="600" fill="#1f2328">Continue as a guest, no account</text>
+<text x="682.0" y="800.0" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">As a guest you can browse, read and listen to</text>
+<text x="682.0" y="818.0" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">free books. Liking, commenting, ordering and</text>
+<text x="682.0" y="836.0" font-size="12" text-anchor="end" font-weight="400" fill="#6b7280">selling need an account.</text>
+</svg>
