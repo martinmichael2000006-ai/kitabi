@@ -1,0 +1,10 @@
+/* كتابي: توكنز الثيم (منسوخة حرفيًا من أول سطور ../app.css). فاتح/غامق بـ data-theme، وتقليل الحركة بـ data-motion، وحجم الخط بـ --fs. */
+:root{--bg:#fdfcfa;--bg2:#f3f0e9;--bg3:#e9e4d8;--text:#17201f;--muted:#5f6b69;--line:#e4dfd3;--btn:#1f4a4d;--btnfg:#fff;--pri:#1f4a4d;--soft:#e4ecea;--acc:#a9792f;--up:#2f7a56;--dn:#a8433f;--ease:cubic-bezier(.22,1,.36,1);--r:14px;--shadow:0 10px 30px -14px rgba(20,30,30,.28);color-scheme:light}
+:root[data-theme="dark"]{--bg:#0e1415;--bg2:#162022;--bg3:#1d2a2c;--text:#ecebe6;--muted:#9aa8a5;--line:#243032;--btn:#d6ad6a;--btnfg:#14100a;--pri:#8cc3be;--soft:#18282a;--acc:#d6ad6a;--up:#6fcf9d;--dn:#ee8f86;--shadow:0 12px 34px -14px rgba(0,0,0,.7);color-scheme:dark}
+
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{font-size:calc(100% * var(--fs,1));scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px);-webkit-text-size-adjust:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:1.0625rem;min-height:100svh;overflow-x:hidden}
+:lang(en) body,:lang(fr) body{line-height:1.65}
+:root[data-motion="reduced"] *,:root[data-motion="reduced"] *::before,:root[data-motion="reduced"] *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}

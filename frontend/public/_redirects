@@ -1,0 +1,16 @@
+# كتابي: Cloudflare Pages (بيتنسخ لـ dist تلقائي).
+# مفيش سطر `/* /index.html 200`: Pages بيشتغل SPA تلقائي (أي مسار مش ملف بيرجّع index.html) طول ما مفيش 404.html في dist.
+# وقواعد _redirects (3xx) بتتنفّذ حتى لو فيه ملف بنفس المسار، فخلّيناها للمسارات اللي بتروح لـ legacy بس.
+#
+# صفحات legacy (بتفضل في dist/legacy.html وبراوترها القديم بالـ hash): الدخول المباشر عليها (refresh، لينك قديم، بوك مارك)
+# بيتحوّل لـ /legacy#<الصفحة>. 302 مقصود مش 301: لو صفحة منهم اتنقلت لـ Vue بعدين، المتصفح ما يفضلش حافظ التحويل.
+# جوه تطبيق Vue نفسه استخدم <a href="/legacy#community"> عادي (مش router-link)، وإلا الراوتر هيفضل جوه Vue.
+/community      /legacy#community         302
+/community/*    /legacy#community/:splat  302
+/sell           /legacy#sell              302
+/sell/*         /legacy#sell/:splat       302
+/profile        /legacy#profile           302
+/profile/*      /legacy#profile/:splat    302
+/read           /legacy#read              302
+/read/*         /legacy#read/:splat       302
+/u/*            /legacy#u/:splat          302
